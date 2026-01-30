@@ -13,4 +13,4 @@
 
 4. **Configure EuroScope:** Run EuroScope. During startup, select the **Turkmenistan.prf** file located inside the sector folder you created
 
-5. ****Profit!**:** If you have followed all the steps correctly, you will see the Turkmenistan sector loaded. Installation is now complete
+5. **Profit!:** If you have followed all the steps correctly, you will see the Turkmenistan sector loaded. Installation is now complete
