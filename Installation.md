@@ -5,7 +5,7 @@
 1. **Prerequisites**: Ensure you have accounts for both VATSIM and Navigraph.
 
 > [!TIP]
-> If you don't have a Navigraph account, you can sign up at https://navigraph.com/. For this installation, you only need the free account; a paid subscription is **not **required. However, we highly recommended to purchase is, as Navigraph provides **the best FMS navigation data and charts for flight simulation.**
+> If you don't have a Navigraph account, you can sign up at https://navigraph.com/. For this installation, you only need the free account; a paid subscription is **not** required. However, we highly recommended to purchase is, as Navigraph provides **the best FMS navigation data and charts for flight simulation.**
 
 2. **Download:** go to https://files.aero-nav.com/TKM and download "TKM Install_Package"
 
